@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Save the Birthday Cake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div id="game-container" class="game-container">
+      <div class="screen screen-welcome active" id="welcome-screen">
+        <div class="sparkle"></div>
+        <div class="screen-inner">
+          <div class="badge">Save the Birthday Cake</div>
+          <h1>🎂 WELCOME TO SAVE THE BIRTHDAY CAKE 🎂</h1>
+          <p>Oh no! The birthday candles are missing! Without them, the birthday cake cannot be lit.</p>
+          <p>🎯 Your Mission: Complete 5 challenges and collect all 5 candles. Only then can you save the birthday!</p>
+          <button class="button button-primary" id="start-button">Start the adventure</button>
+        </div>
+      </div>
+
+      <div class="screen screen-level" id="level-screen">
+        <div class="top-bar">
+          <div class="status">Candles: <span id="candle-count">0</span>/5</div>
+          <div class="level-label" id="level-label">Level 1</div>
+        </div>
+        <div class="screen-inner" id="level-content"></div>
+        <div class="footer-actions" id="level-actions"></div>
+      </div>
+
+      <div class="screen screen-celebration" id="celebration-screen">
+        <div class="fireworks"></div>
+        <div class="screen-inner">
+          <div class="badge badge-success">Mission Complete</div>
+          <h1>🎉 HAPPY BIRTHDAY PAPA ❤️</h1>
+          <p>The cake is safe, the candles are glowing, and the celebration begins.</p>
+          <div class="cake-hero">
+            <div class="cake-top"></div>
+            <div class="cake-body"></div>
+            <div class="candle-row">
+              <span class="candle"></span>
+              <span class="candle"></span>
+              <span class="candle"></span>
+              <span class="candle"></span>
+              <span class="candle"></span>
+            </div>
+          </div>
+          <div class="final-text">
+            <p>      🕯️🕯️🕯️🕯️🕯️</p>
+            <p>🎂 THE BIRTHDAY CAKE IS SAVED! 🎂</p>
+            <p>🏆 MISSION COMPLETE 🏆</p>
+            <p>❤️ HAPPY BIRTHDAY PAPA ❤️</p>
+            <p>Thank you for your love,</p>
+            <p>your hard work,</p>
+            <p>and everything you do for our family.</p>
+            <p>This little gift for you</p>
+            <p>This little game was made with love.</p>
+            <p>❤️ From Your Samadnya ❤️</p>
+          </div>
+          <button class="button button-secondary" id="replay-button">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <audio id="pop-sound" preload="auto"></audio>
+  <audio id="success-sound" preload="auto"></audio>
+  <audio id="error-sound" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
